@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T18:16-03:00",
+ "atualizado": "2026-12-29T15:26-03:00",
  "diasColetados": 33,
  "nomes": {
   "geral": "Geral",
@@ -12,7 +12,7 @@
   "dias": 7,
   "diasMedidos": 7,
   "completo": true,
-  "desde": "2026-12-21",
+  "desde": "2026-12-22",
   "segmentos": {
    "geral": [
     {
@@ -30,18 +30,32 @@
      "vendasPeriodo": 3391
     },
     {
-     "itemId": "23099337262",
-     "shopId": "811879342",
-     "name": "Liquidificador Britânia 2,6L 4 Velocidades Diamante 1100",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-8259c-muw81gu2o9hf5b",
-     "newPrice": 94.9,
-     "oldPrice": 150.63,
-     "discount": 37,
-     "sales": 13673,
+     "itemId": "57469554642",
+     "shopId": "602277341",
+     "name": "Escova de Cabelo para Desembaraçar sem Quebrar os Fios",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mvls8q0ynw1uab",
+     "newPrice": 12,
+     "oldPrice": 12,
+     "discount": 0,
+     "sales": 5060,
      "rating": 4.9,
-     "commission": 2.85,
-     "affiliateLink": "https://s.shopee.com.br/60UInaEL7u",
-     "vendasPeriodo": 1493
+     "commission": 0.96,
+     "affiliateLink": "https://s.shopee.com.br/9ARLycIPbn",
+     "vendasPeriodo": 2496
+    },
+    {
+     "itemId": "58212716558",
+     "shopId": "1855095856",
+     "name": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+     "newPrice": 36.9,
+     "oldPrice": 60.49,
+     "discount": 39,
+     "sales": 40612,
+     "rating": 4.9,
+     "commission": 9.59,
+     "affiliateLink": "https://s.shopee.com.br/5qAu0UV6Mx",
+     "vendasPeriodo": 1845
     },
     {
      "itemId": "23299372913",
@@ -54,22 +68,22 @@
      "sales": 18027,
      "rating": 4.9,
      "commission": 1.48,
-     "affiliateLink": "https://s.shopee.com.br/1qejpx2zoB",
+     "affiliateLink": "https://s.shopee.com.br/7fcYBrO7e6",
      "vendasPeriodo": 1020
     },
     {
-     "itemId": "58218337473",
-     "shopId": "1760490898",
-     "name": "Descascador De Aço Inoxidável 3 Em 1 Para Fatiar E Descascar Cozinha Com Alça De Madeira Abridor De Garrafas",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mt8o30kudgqp52",
-     "newPrice": 12.99,
-     "oldPrice": 32.48,
-     "discount": 60,
-     "sales": 4116,
-     "rating": 4.7,
-     "commission": 0.39,
-     "affiliateLink": "https://s.shopee.com.br/7KzgO29GQ2",
-     "vendasPeriodo": 521
+     "itemId": "56058959096",
+     "shopId": "396348210",
+     "name": "Amaciador De Carne Batedor Frango Bife Com Furador Aço Inox",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mn646x6dspa8a8",
+     "newPrice": 17.9,
+     "oldPrice": 17.9,
+     "discount": 0,
+     "sales": 917,
+     "rating": 4.9,
+     "commission": 2.86,
+     "affiliateLink": "https://s.shopee.com.br/1W1tRJVTFL",
+     "vendasPeriodo": 538
     },
     {
      "itemId": "18997974535",
@@ -82,7 +96,7 @@
      "sales": 2467,
      "rating": 4.9,
      "commission": 2.46,
-     "affiliateLink": "https://s.shopee.com.br/7AgGBj9tkv",
+     "affiliateLink": "https://s.shopee.com.br/AAJtASEbZp",
      "vendasPeriodo": 291
     },
     {
@@ -96,7 +110,7 @@
      "sales": 3454,
      "rating": 4.8,
      "commission": 4.66,
-     "affiliateLink": "https://s.shopee.com.br/5frSOyFbnk",
+     "affiliateLink": "https://s.shopee.com.br/8KsEz5LaIg",
      "vendasPeriodo": 216
     },
     {
@@ -110,7 +124,7 @@
      "sales": 1737,
      "rating": 4.6,
      "commission": 8.96,
-     "affiliateLink": "https://s.shopee.com.br/3qPoDbMaWD",
+     "affiliateLink": "https://s.shopee.com.br/5VY3bsWN2r",
      "vendasPeriodo": 101
     },
     {
@@ -118,12 +132,12 @@
      "shopId": "1523913267",
      "name": "Alvejante Percarbonato de Sódio Calisul 99% Puro Sem Cloro Limpeza Roupa Branca Colorida Clareador Tira Mancha",
      "image": "https://cf.shopee.com.br/file/br-11134207-820mf-ms6z4y7egao720",
-     "newPrice": 39.9,
-     "oldPrice": 40.71,
-     "discount": 2,
+     "newPrice": 25.9,
+     "oldPrice": 39.85,
+     "discount": 35,
      "sales": 697,
      "rating": 4.9,
-     "commission": 9.18,
+     "commission": 5.96,
      "affiliateLink": "https://s.shopee.com.br/1gLJdcUpuK",
      "vendasPeriodo": 0
     },
@@ -139,20 +153,6 @@
      "rating": 4.9,
      "commission": 10.4,
      "affiliateLink": "https://s.shopee.com.br/2VuQd9RfDZ",
-     "vendasPeriodo": 0
-    },
-    {
-     "itemId": "58256439593",
-     "shopId": "761647073",
-     "name": "Percarbonato Calisul Tira Manchas Roupas Brancas e Coloridas",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d",
-     "newPrice": 16.49,
-     "oldPrice": 31.71,
-     "discount": 48,
-     "sales": 51163,
-     "rating": 4.9,
-     "commission": 1.48,
-     "affiliateLink": "https://s.shopee.com.br/30qhE5yYR0",
      "vendasPeriodo": 0
     }
    ],
@@ -210,7 +210,7 @@
      "sales": 18027,
      "rating": 4.9,
      "commission": 1.48,
-     "affiliateLink": "https://s.shopee.com.br/1qejpx2zoB",
+     "affiliateLink": "https://s.shopee.com.br/7fcYBrO7e6",
      "vendasPeriodo": 1020
     },
     {
@@ -223,23 +223,9 @@
      "discount": 0,
      "sales": 16879,
      "rating": 4.8,
-     "commission": 2.38,
+     "commission": 0.95,
      "affiliateLink": "https://s.shopee.com.br/BWVqt9LBh",
      "vendasPeriodo": 758
-    },
-    {
-     "itemId": "23398892792",
-     "shopId": "1223641329",
-     "name": "Pasta Sanfonada A4 12 Divisórias com Elástico em Polipropileno Escolar e Escritório",
-     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-meligd367qipdc",
-     "newPrice": 11.88,
-     "oldPrice": 37.13,
-     "discount": 68,
-     "sales": 9990,
-     "rating": 4.9,
-     "commission": 0.36,
-     "affiliateLink": "https://s.shopee.com.br/8KsDZt53O0",
-     "vendasPeriodo": 738
     },
     {
      "itemId": "23798560672",
@@ -294,8 +280,22 @@
      "sales": 11880,
      "rating": 4.7,
      "commission": 1.05,
-     "affiliateLink": "https://s.shopee.com.br/4VfV0ptjH5",
+     "affiliateLink": "https://s.shopee.com.br/6AnkP7cIRS",
      "vendasPeriodo": 595
+    },
+    {
+     "itemId": "20699892486",
+     "shopId": "1547995492",
+     "name": "Sapateira 4/5 Andares Organizador de Sapatos Tênis 8/10 Pares Desmontável Multiuso para Sapatos, Livros e Brinquedos",
+     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhm77p5j0ruu03",
+     "newPrice": 18.33,
+     "oldPrice": 40.73,
+     "discount": 55,
+     "sales": 4226,
+     "rating": 4.6,
+     "commission": 0.55,
+     "affiliateLink": "https://s.shopee.com.br/9KkklqgpP0",
+     "vendasPeriodo": 519
     }
    ],
    "beauty": [
@@ -312,6 +312,20 @@
      "commission": 4.49,
      "affiliateLink": "https://s.shopee.com.br/8KsDZurWlA",
      "vendasPeriodo": 6338
+    },
+    {
+     "itemId": "58212716558",
+     "shopId": "1855095856",
+     "name": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+     "newPrice": 36.9,
+     "oldPrice": 60.49,
+     "discount": 39,
+     "sales": 40612,
+     "rating": 4.9,
+     "commission": 9.59,
+     "affiliateLink": "https://s.shopee.com.br/5qAu0UV6Mx",
+     "vendasPeriodo": 1845
     },
     {
      "itemId": "25293647491",
@@ -342,6 +356,34 @@
      "vendasPeriodo": 1245
     },
     {
+     "itemId": "58254438880",
+     "shopId": "495151609",
+     "name": "Kit 1x à 3x Pomadas Cera Caramelito 80g Infinity Classe A - Antifrizz Penteados Modela Alta Fixação Hidrata os Fios Fox",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mq5gzlvr8kcj7a",
+     "newPrice": 23.17,
+     "oldPrice": 23.17,
+     "discount": 0,
+     "sales": 29735,
+     "rating": 4.8,
+     "commission": 1.62,
+     "affiliateLink": "https://s.shopee.com.br/9ph1MguDDp",
+     "vendasPeriodo": 1054
+    },
+    {
+     "itemId": "52908490120",
+     "shopId": "1006215031",
+     "name": " Bastão de Sombra com Textura Suave, Fácil de Misturar, Longa Duração, Impermeável e Portátil para Maquiagem dos Olhos",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-8258v-mukcpdcmn20z04",
+     "newPrice": 14.29,
+     "oldPrice": 68.05,
+     "discount": 79,
+     "sales": 5902,
+     "rating": 4.7,
+     "commission": 1.86,
+     "affiliateLink": "https://s.shopee.com.br/2BHaEZkCmj",
+     "vendasPeriodo": 993
+    },
+    {
      "itemId": "58208444702",
      "shopId": "373261329",
      "name": "Principia Kit Protetor Solar PS-01 FPS 60 + PS-05 FPS 70- escolha seu tom",
@@ -352,7 +394,7 @@
      "sales": 5579,
      "rating": 4.9,
      "commission": 2.27,
-     "affiliateLink": "https://s.shopee.com.br/3g6O1L9IEj",
+     "affiliateLink": "https://s.shopee.com.br/LpxSRo0k4",
      "vendasPeriodo": 810
     },
     {
@@ -380,7 +422,7 @@
      "sales": 5412,
      "rating": 5,
      "commission": 54.05,
-     "affiliateLink": "https://s.shopee.com.br/6fjzaqxs9G",
+     "affiliateLink": "https://s.shopee.com.br/2VuS2QflLR",
      "vendasPeriodo": 723
     },
     {
@@ -396,48 +438,6 @@
      "commission": 11.1,
      "affiliateLink": "https://s.shopee.com.br/5qAsbK12px",
      "vendasPeriodo": 639
-    },
-    {
-     "itemId": "42363772189",
-     "shopId": "457864097",
-     "name": "[OFFICIAL] Numbuzin No.9 NAD Bio Lifting Eye Cream 10ml / 20ml /Duo Set",
-     "image": "https://cf.shopee.com.br/file/sg-11134207-82596-mwawadwfnksucb",
-     "newPrice": 91.5,
-     "oldPrice": 277.27,
-     "discount": 67,
-     "sales": 4735,
-     "rating": 5,
-     "commission": 21.96,
-     "affiliateLink": "https://s.shopee.com.br/3Vmxp29vZi",
-     "vendasPeriodo": 466
-    },
-    {
-     "itemId": "22794407161",
-     "shopId": "375201738",
-     "name": "10/20/30/50 Pçs Pasta De Nariz De Limpeza Profunda Carvão De Bambu Cravo Ponto Nasal Tira Ferramentas",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mlj5417osmbq8f",
-     "newPrice": 10.99,
-     "oldPrice": 21.98,
-     "discount": 50,
-     "sales": 9215,
-     "rating": 4.6,
-     "commission": 0.33,
-     "affiliateLink": "https://s.shopee.com.br/6VQZOXyVU1",
-     "vendasPeriodo": 390
-    },
-    {
-     "itemId": "22598549816",
-     "shopId": "1304513381",
-     "name": "HIDRATANTE FACIAL CALMING CREAM  - CREAMY",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-8259l-mwq2xu7l5vk823",
-     "newPrice": 50.99,
-     "oldPrice": 60.7,
-     "discount": 16,
-     "sales": 5650,
-     "rating": 5,
-     "commission": 3.06,
-     "affiliateLink": "https://s.shopee.com.br/6L79CEz8oy",
-     "vendasPeriodo": 336
     }
    ],
    "tech": [
@@ -502,12 +502,12 @@
      "shopId": "1396355892",
      "name": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
      "image": "https://cf.shopee.com.br/file/sg-11134201-7rav0-mairf8w1nd37d7",
-     "newPrice": 20.98,
-     "oldPrice": 33.84,
+     "newPrice": 21.98,
+     "oldPrice": 35.45,
      "discount": 38,
      "sales": 11203,
      "rating": 4.8,
-     "commission": 0.63,
+     "commission": 0.66,
      "affiliateLink": "https://s.shopee.com.br/2qXH1ptZpS",
      "vendasPeriodo": 781
     },
@@ -730,7 +730,7 @@
   "dias": 30,
   "diasMedidos": 30,
   "completo": true,
-  "desde": "2026-11-28",
+  "desde": "2026-11-29",
   "segmentos": {
    "geral": [
     {
@@ -744,8 +744,8 @@
      "sales": 50869,
      "rating": 4.8,
      "commission": 1.55,
-     "affiliateLink": "https://s.shopee.com.br/gSmRo7RAq",
-     "vendasPeriodo": 30604
+     "affiliateLink": "https://s.shopee.com.br/AKdJMlDyEs",
+     "vendasPeriodo": 28947
     },
     {
      "itemId": "58212716558",
@@ -758,8 +758,8 @@
      "sales": 40612,
      "rating": 4.9,
      "commission": 9.59,
-     "affiliateLink": "https://s.shopee.com.br/AAJrlIswXr",
-     "vendasPeriodo": 9364
+     "affiliateLink": "https://s.shopee.com.br/5qAu0UV6Mx",
+     "vendasPeriodo": 9455
     },
     {
      "itemId": "23299372913",
@@ -772,8 +772,8 @@
      "sales": 18027,
      "rating": 4.9,
      "commission": 1.48,
-     "affiliateLink": "https://s.shopee.com.br/1qejpx2zoB",
-     "vendasPeriodo": 1353
+     "affiliateLink": "https://s.shopee.com.br/7fcYBrO7e6",
+     "vendasPeriodo": 1501
     },
     {
      "itemId": "58256439593",
@@ -799,8 +799,8 @@
      "discount": 39,
      "sales": 7193,
      "rating": 4.9,
-     "commission": 9.07,
-     "affiliateLink": "https://s.shopee.com.br/AKdHxajuhc",
+     "commission": 1.05,
+     "affiliateLink": "https://s.shopee.com.br/7pvyOANUJ9",
      "vendasPeriodo": 0
     },
     {
@@ -814,7 +814,7 @@
      "sales": 14436,
      "rating": 4.9,
      "commission": 4.86,
-     "affiliateLink": "https://s.shopee.com.br/1BP32j5X9z",
+     "affiliateLink": "https://s.shopee.com.br/2Lb1q3iQTa",
      "vendasPeriodo": 0
     }
    ],
@@ -830,8 +830,8 @@
      "sales": 50869,
      "rating": 4.8,
      "commission": 1.55,
-     "affiliateLink": "https://s.shopee.com.br/gSmRo7RAq",
-     "vendasPeriodo": 30604
+     "affiliateLink": "https://s.shopee.com.br/AKdJMlDyEs",
+     "vendasPeriodo": 28947
     },
     {
      "itemId": "22494391164",
@@ -845,7 +845,7 @@
      "rating": 4.8,
      "commission": 1.3,
      "affiliateLink": "https://s.shopee.com.br/3g6O1Jw15C",
-     "vendasPeriodo": 20211
+     "vendasPeriodo": 19715
     },
     {
      "itemId": "21198286873",
@@ -859,7 +859,7 @@
      "rating": 4.8,
      "commission": 2.73,
      "affiliateLink": "https://s.shopee.com.br/50blblqwNa",
-     "vendasPeriodo": 13351
+     "vendasPeriodo": 12664
     },
     {
      "itemId": "58200253216",
@@ -873,7 +873,7 @@
      "rating": 4.5,
      "commission": 5.56,
      "affiliateLink": "https://s.shopee.com.br/W9MFV84Vn",
-     "vendasPeriodo": 12423
+     "vendasPeriodo": 11954
     },
     {
      "itemId": "16692338189",
@@ -887,7 +887,7 @@
      "rating": 4.9,
      "commission": 0.64,
      "affiliateLink": "https://s.shopee.com.br/3BA7QOxv63",
-     "vendasPeriodo": 12403
+     "vendasPeriodo": 11636
     },
     {
      "itemId": "22698377160",
@@ -901,7 +901,7 @@
      "rating": 4.8,
      "commission": 2,
      "affiliateLink": "https://s.shopee.com.br/115cqQ6AUw",
-     "vendasPeriodo": 10879
+     "vendasPeriodo": 10386
     },
     {
      "itemId": "18498287249",
@@ -915,7 +915,7 @@
      "rating": 4.6,
      "commission": 0.7,
      "affiliateLink": "https://s.shopee.com.br/1W1tRL4GU5",
-     "vendasPeriodo": 9149
+     "vendasPeriodo": 9745
     },
     {
      "itemId": "20199206047",
@@ -928,8 +928,8 @@
      "sales": 15139,
      "rating": 4.9,
      "commission": 6.3,
-     "affiliateLink": "https://s.shopee.com.br/AAJrlFY9mb",
-     "vendasPeriodo": 8603
+     "affiliateLink": "https://s.shopee.com.br/W9Nehxrwm",
+     "vendasPeriodo": 7995
     },
     {
      "itemId": "23798560672",
@@ -943,7 +943,7 @@
      "rating": 4.8,
      "commission": 0.39,
      "affiliateLink": "https://s.shopee.com.br/qmCe76npt",
-     "vendasPeriodo": 8259
+     "vendasPeriodo": 7811
     },
     {
      "itemId": "22394412338",
@@ -957,7 +957,7 @@
      "rating": 4.8,
      "commission": 0.3,
      "affiliateLink": "https://s.shopee.com.br/Lpw3C8hqk",
-     "vendasPeriodo": 7721
+     "vendasPeriodo": 7738
     }
    ],
    "beauty": [
@@ -973,21 +973,21 @@
      "rating": 4.9,
      "commission": 4.49,
      "affiliateLink": "https://s.shopee.com.br/8KsDZurWlA",
-     "vendasPeriodo": 17388
+     "vendasPeriodo": 17607
     },
     {
      "itemId": "58254438880",
      "shopId": "495151609",
      "name": "Kit 1x à 3x Pomadas Cera Caramelito 80g Infinity Classe A - Antifrizz Penteados Modela Alta Fixação Hidrata os Fios Fox",
      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mq5gzlvr8kcj7a",
-     "newPrice": 12.99,
-     "oldPrice": 27.06,
-     "discount": 52,
+     "newPrice": 23.17,
+     "oldPrice": 23.17,
+     "discount": 0,
      "sales": 29735,
      "rating": 4.8,
-     "commission": 0.91,
+     "commission": 1.62,
      "affiliateLink": "https://s.shopee.com.br/9ph1MguDDp",
-     "vendasPeriodo": 11665
+     "vendasPeriodo": 11393
     },
     {
      "itemId": "58212716558",
@@ -1000,8 +1000,8 @@
      "sales": 40612,
      "rating": 4.9,
      "commission": 9.59,
-     "affiliateLink": "https://s.shopee.com.br/AAJrlIswXr",
-     "vendasPeriodo": 9364
+     "affiliateLink": "https://s.shopee.com.br/5qAu0UV6Mx",
+     "vendasPeriodo": 9455
     },
     {
      "itemId": "58254975111",
@@ -1015,7 +1015,7 @@
      "rating": 4.8,
      "commission": 0.36,
      "affiliateLink": "https://s.shopee.com.br/1qejpxlTSd",
-     "vendasPeriodo": 7244
+     "vendasPeriodo": 6912
     },
     {
      "itemId": "58262774075",
@@ -1028,8 +1028,8 @@
      "sales": 17097,
      "rating": 5,
      "commission": 8.34,
-     "affiliateLink": "https://s.shopee.com.br/2qXH1pKrQq",
-     "vendasPeriodo": 5812
+     "affiliateLink": "https://s.shopee.com.br/W9NelIWCH",
+     "vendasPeriodo": 5209
     },
     {
      "itemId": "22696241891",
@@ -1043,7 +1043,7 @@
      "rating": 4.7,
      "commission": 0.36,
      "affiliateLink": "https://s.shopee.com.br/1BP32jo0oR",
-     "vendasPeriodo": 4545
+     "vendasPeriodo": 4551
     },
     {
      "itemId": "10123516773",
@@ -1056,8 +1056,8 @@
      "sales": 8047,
      "rating": 5,
      "commission": 1.42,
-     "affiliateLink": "https://s.shopee.com.br/gSmRpKiKR",
-     "vendasPeriodo": 4294
+     "affiliateLink": "https://s.shopee.com.br/2gDsEjf80o",
+     "vendasPeriodo": 4256
     },
     {
      "itemId": "28895533623",
@@ -1071,7 +1071,7 @@
      "rating": 5,
      "commission": 11.1,
      "affiliateLink": "https://s.shopee.com.br/5qAsbK12px",
-     "vendasPeriodo": 4224
+     "vendasPeriodo": 4109
     },
     {
      "itemId": "29374862474",
@@ -1085,7 +1085,7 @@
      "rating": 5,
      "commission": 38.22,
      "affiliateLink": "https://s.shopee.com.br/9fNbAMmS3Y",
-     "vendasPeriodo": 3916
+     "vendasPeriodo": 3959
     },
     {
      "itemId": "22293678055",
@@ -1099,24 +1099,10 @@
      "rating": 4.9,
      "commission": 2.71,
      "affiliateLink": "https://s.shopee.com.br/8VBdmDM5w0",
-     "vendasPeriodo": 3841
+     "vendasPeriodo": 3664
     }
    ],
    "tech": [
-    {
-     "itemId": "14241654483",
-     "shopId": "461633669",
-     "name": "Amplificador De Imagem Da Tela Do Celular Ampliada Lupa 3d Tela",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-825b2-musyns3rhqm886",
-     "newPrice": 15.99,
-     "oldPrice": 30.17,
-     "discount": 47,
-     "sales": 12007,
-     "rating": 4.6,
-     "commission": 2.4,
-     "affiliateLink": "https://s.shopee.com.br/7fcWmjx7CW",
-     "vendasPeriodo": 7793
-    },
     {
      "itemId": "23694958937",
      "shopId": "1362240140",
@@ -1129,21 +1115,35 @@
      "rating": 4.9,
      "commission": 0.65,
      "affiliateLink": "https://s.shopee.com.br/50blbolKQn",
-     "vendasPeriodo": 7742
+     "vendasPeriodo": 7733
+    },
+    {
+     "itemId": "14241654483",
+     "shopId": "461633669",
+     "name": "Amplificador De Imagem Da Tela Do Celular Ampliada Lupa 3d Tela",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-825b2-musyns3rhqm886",
+     "newPrice": 15.99,
+     "oldPrice": 30.17,
+     "discount": 47,
+     "sales": 12007,
+     "rating": 4.6,
+     "commission": 2.4,
+     "affiliateLink": "https://s.shopee.com.br/7fcWmjx7CW",
+     "vendasPeriodo": 7636
     },
     {
      "itemId": "21798200941",
      "shopId": "1396355892",
      "name": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
      "image": "https://cf.shopee.com.br/file/sg-11134201-7rav0-mairf8w1nd37d7",
-     "newPrice": 20.98,
-     "oldPrice": 33.84,
+     "newPrice": 21.98,
+     "oldPrice": 35.45,
      "discount": 38,
      "sales": 11203,
      "rating": 4.8,
-     "commission": 0.63,
+     "commission": 0.66,
      "affiliateLink": "https://s.shopee.com.br/2qXH1ptZpS",
-     "vendasPeriodo": 6019
+     "vendasPeriodo": 6009
     },
     {
      "itemId": "58216407854",
@@ -1157,7 +1157,7 @@
      "rating": 4.7,
      "commission": 2.24,
      "affiliateLink": "https://s.shopee.com.br/7KzgO6cRhX",
-     "vendasPeriodo": 4369
+     "vendasPeriodo": 4143
     },
     {
      "itemId": "46961279852",
@@ -1171,7 +1171,7 @@
      "rating": 4.8,
      "commission": 1.65,
      "affiliateLink": "https://s.shopee.com.br/80FNBMZRbf",
-     "vendasPeriodo": 3420
+     "vendasPeriodo": 3400
     },
     {
      "itemId": "22693960720",
@@ -1185,7 +1185,7 @@
      "rating": 4.7,
      "commission": 2.35,
      "affiliateLink": "https://s.shopee.com.br/3Vmxp3r2Te",
-     "vendasPeriodo": 3202
+     "vendasPeriodo": 3254
     },
     {
      "itemId": "23094489776",
@@ -1199,35 +1199,7 @@
      "rating": 4.9,
      "commission": 1.57,
      "affiliateLink": "https://s.shopee.com.br/1LiTF6LE3m",
-     "vendasPeriodo": 1740
-    },
-    {
-     "itemId": "23898840408",
-     "shopId": "1569423967",
-     "name": "Película Ceramica Fosca Privacidade iPhone 6 7 8 X XS 11 12 13 14 15 16 17 18 Pro Max Anti-Impacto",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-824i6-mdxn5rob2hhde2",
-     "newPrice": 16.78,
-     "oldPrice": 23.97,
-     "discount": 30,
-     "sales": 5871,
-     "rating": 4.8,
-     "commission": 2.18,
-     "affiliateLink": "https://s.shopee.com.br/4B2ecJARJ5",
-     "vendasPeriodo": 1365
-    },
-    {
-     "itemId": "22594276889",
-     "shopId": "1558233660",
-     "name": "Carregador rápido de 120W 67W com 6A USB C cabo 1M para Mi Turbo Charge Turbo Power Cabo USB + Cabo Tipo C",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwm-mcqg8gq4duyo5b",
-     "newPrice": 19.9,
-     "oldPrice": 49.75,
-     "discount": 60,
-     "sales": 4912,
-     "rating": 4.6,
-     "commission": 0.6,
-     "affiliateLink": "https://s.shopee.com.br/BWVqxPfQR",
-     "vendasPeriodo": 1244
+     "vendasPeriodo": 1604
     },
     {
      "itemId": "22797599385",
@@ -1241,7 +1213,35 @@
      "rating": 4.7,
      "commission": 0.51,
      "affiliateLink": "https://s.shopee.com.br/5frSP2in5F",
-     "vendasPeriodo": 1239
+     "vendasPeriodo": 1320
+    },
+    {
+     "itemId": "22594276889",
+     "shopId": "1558233660",
+     "name": "Carregador rápido de 120W 67W com 6A USB C cabo 1M para Mi Turbo Charge Turbo Power Cabo USB + Cabo Tipo C",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwm-mcqg8gq4duyo5b",
+     "newPrice": 19.9,
+     "oldPrice": 49.75,
+     "discount": 60,
+     "sales": 4912,
+     "rating": 4.6,
+     "commission": 0.6,
+     "affiliateLink": "https://s.shopee.com.br/BWVqxPfQR",
+     "vendasPeriodo": 1245
+    },
+    {
+     "itemId": "23898840408",
+     "shopId": "1569423967",
+     "name": "Película Ceramica Fosca Privacidade iPhone 6 7 8 X XS 11 12 13 14 15 16 17 18 Pro Max Anti-Impacto",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-824i6-mdxn5rob2hhde2",
+     "newPrice": 16.78,
+     "oldPrice": 23.97,
+     "discount": 30,
+     "sales": 5871,
+     "rating": 4.8,
+     "commission": 2.18,
+     "affiliateLink": "https://s.shopee.com.br/4B2ecJARJ5",
+     "vendasPeriodo": 1189
     }
    ],
    "style": [
@@ -1257,7 +1257,7 @@
      "rating": 4.9,
      "commission": 3.19,
      "affiliateLink": "https://s.shopee.com.br/AUwi9zcO2H",
-     "vendasPeriodo": 4999
+     "vendasPeriodo": 4848
     },
     {
      "itemId": "58204813363",
@@ -1271,7 +1271,7 @@
      "rating": 4.8,
      "commission": 1.2,
      "affiliateLink": "https://s.shopee.com.br/Lpw3IolFU",
-     "vendasPeriodo": 3609
+     "vendasPeriodo": 3546
     },
     {
      "itemId": "58268781432",
@@ -1285,7 +1285,7 @@
      "rating": 4.8,
      "commission": 2.27,
      "affiliateLink": "https://s.shopee.com.br/4VfV0xzEDa",
-     "vendasPeriodo": 3356
+     "vendasPeriodo": 3227
     },
     {
      "itemId": "21399069053",
@@ -1299,7 +1299,7 @@
      "rating": 4.7,
      "commission": 4.49,
      "affiliateLink": "https://s.shopee.com.br/9V4Ay9gC43",
-     "vendasPeriodo": 2822
+     "vendasPeriodo": 2921
     },
     {
      "itemId": "41518716769",
@@ -1313,7 +1313,7 @@
      "rating": 4.8,
      "commission": 1.6,
      "affiliateLink": "https://s.shopee.com.br/7AgGBrOkOC",
-     "vendasPeriodo": 2762
+     "vendasPeriodo": 2687
     },
     {
      "itemId": "22997292672",
@@ -1327,35 +1327,7 @@
      "rating": 4.5,
      "commission": 2.99,
      "affiliateLink": "https://s.shopee.com.br/7fcWmmnAmy",
-     "vendasPeriodo": 2451
-    },
-    {
-     "itemId": "58208408918",
-     "shopId": "1739671384",
-     "name": "4/5 Andares Sapateira Multiuso Desmontável Organizadora de Sapatos e Tênis 8/10 Pares Para Livros e Brinquedos",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mnwwivd10veo89",
-     "newPrice": 18.99,
-     "oldPrice": 18.99,
-     "discount": 0,
-     "sales": 5902,
-     "rating": 4.7,
-     "commission": 0.57,
-     "affiliateLink": "https://s.shopee.com.br/5VY2CnvQBP",
-     "vendasPeriodo": 2082
-    },
-    {
-     "itemId": "18698032904",
-     "shopId": "615604454",
-     "name": "Vestido Infantil Menina Princesa Vermelho  Natal Listrado Barrado Varias Cores para Festas De Natal",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820ld-musm609u9o1sce",
-     "newPrice": 33.9,
-     "oldPrice": 89.21,
-     "discount": 62,
-     "sales": 4575,
-     "rating": 4.9,
-     "commission": 2.37,
-     "affiliateLink": "https://s.shopee.com.br/9ph1MlEayy",
-     "vendasPeriodo": 2074
+     "vendasPeriodo": 2337
     },
     {
      "itemId": "22498946077",
@@ -1369,7 +1341,35 @@
      "rating": 4.5,
      "commission": 5.07,
      "affiliateLink": "https://s.shopee.com.br/9fNbASFEJx",
-     "vendasPeriodo": 2052
+     "vendasPeriodo": 2017
+    },
+    {
+     "itemId": "18698032904",
+     "shopId": "615604454",
+     "name": "Vestido Infantil Menina Princesa Vermelho  Natal Listrado Barrado Varias Cores para Festas De Natal",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820ld-musm609u9o1sce",
+     "newPrice": 33.9,
+     "oldPrice": 96.86,
+     "discount": 65,
+     "sales": 4575,
+     "rating": 4.9,
+     "commission": 2.37,
+     "affiliateLink": "https://s.shopee.com.br/9ph1MlEayy",
+     "vendasPeriodo": 1984
+    },
+    {
+     "itemId": "58208408918",
+     "shopId": "1739671384",
+     "name": "4/5 Andares Sapateira Multiuso Desmontável Organizadora de Sapatos e Tênis 8/10 Pares Para Livros e Brinquedos",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mnwwivd10veo89",
+     "newPrice": 18.99,
+     "oldPrice": 18.99,
+     "discount": 0,
+     "sales": 5902,
+     "rating": 4.7,
+     "commission": 0.57,
+     "affiliateLink": "https://s.shopee.com.br/5VY2CnvQBP",
+     "vendasPeriodo": 1978
     },
     {
      "itemId": "23998943440",
@@ -1383,7 +1383,7 @@
      "rating": 4.9,
      "commission": 6,
      "affiliateLink": "https://s.shopee.com.br/9V4Ay9Frew",
-     "vendasPeriodo": 1971
+     "vendasPeriodo": 1896
     }
    ]
   }
