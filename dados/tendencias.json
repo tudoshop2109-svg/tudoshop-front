@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T15:26-03:00",
+ "atualizado": "2026-12-30T20:25-03:00",
  "diasColetados": 33,
  "nomes": {
   "geral": "Geral",
@@ -12,7 +12,7 @@
   "dias": 7,
   "diasMedidos": 7,
   "completo": true,
-  "desde": "2026-12-22",
+  "desde": "2026-12-23",
   "segmentos": {
    "geral": [
     {
@@ -23,11 +23,11 @@
      "newPrice": 39.9,
      "oldPrice": 44.83,
      "discount": 11,
-     "sales": 7038,
+     "sales": 8093,
      "rating": 4.8,
      "commission": 5.19,
      "affiliateLink": "https://s.shopee.com.br/2Lb0QqSIYW",
-     "vendasPeriodo": 3391
+     "vendasPeriodo": 3996
     },
     {
      "itemId": "57469554642",
@@ -37,25 +37,11 @@
      "newPrice": 12,
      "oldPrice": 12,
      "discount": 0,
-     "sales": 5060,
+     "sales": 5876,
      "rating": 4.9,
      "commission": 0.96,
-     "affiliateLink": "https://s.shopee.com.br/9ARLycIPbn",
-     "vendasPeriodo": 2496
-    },
-    {
-     "itemId": "58212716558",
-     "shopId": "1855095856",
-     "name": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
-     "newPrice": 36.9,
-     "oldPrice": 60.49,
-     "discount": 39,
-     "sales": 40612,
-     "rating": 4.9,
-     "commission": 9.59,
-     "affiliateLink": "https://s.shopee.com.br/5qAu0UV6Mx",
-     "vendasPeriodo": 1845
+     "affiliateLink": "https://s.shopee.com.br/1BP6NL9mHa",
+     "vendasPeriodo": 2890
     },
     {
      "itemId": "23299372913",
@@ -65,39 +51,39 @@
      "newPrice": 16.49,
      "oldPrice": 31.71,
      "discount": 48,
-     "sales": 18027,
+     "sales": 18785,
      "rating": 4.9,
      "commission": 1.48,
-     "affiliateLink": "https://s.shopee.com.br/7fcYBrO7e6",
-     "vendasPeriodo": 1020
+     "affiliateLink": "https://s.shopee.com.br/AAJv5sbW0u",
+     "vendasPeriodo": 1566
+    },
+    {
+     "itemId": "58212716558",
+     "shopId": "1855095856",
+     "name": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+     "newPrice": 36.9,
+     "oldPrice": 60.49,
+     "discount": 39,
+     "sales": 40939,
+     "rating": 4.9,
+     "commission": 9.59,
+     "affiliateLink": "https://s.shopee.com.br/2VuTxn4hZi",
+     "vendasPeriodo": 1393
     },
     {
      "itemId": "56058959096",
      "shopId": "396348210",
      "name": "Amaciador De Carne Batedor Frango Bife Com Furador Aço Inox",
      "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mn646x6dspa8a8",
-     "newPrice": 17.9,
-     "oldPrice": 17.9,
-     "discount": 0,
-     "sales": 917,
+     "newPrice": 14.9,
+     "oldPrice": 19.35,
+     "discount": 23,
+     "sales": 1756,
      "rating": 4.9,
-     "commission": 2.86,
-     "affiliateLink": "https://s.shopee.com.br/1W1tRJVTFL",
-     "vendasPeriodo": 538
-    },
-    {
-     "itemId": "18997974535",
-     "shopId": "1345719405",
-     "name": "Jogo 2/4/6 Taças 340Ml Vidro Diamond Bico Jaca Abacaxi Conjunto Taça Para Água Vinho Tinto Suco Diamante Mesa Posta",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mldnylumwikm80",
-     "newPrice": 18.89,
-     "oldPrice": 49.71,
-     "discount": 62,
-     "sales": 2467,
-     "rating": 4.9,
-     "commission": 2.46,
-     "affiliateLink": "https://s.shopee.com.br/AAJtASEbZp",
-     "vendasPeriodo": 291
+     "commission": 2.38,
+     "affiliateLink": "https://s.shopee.com.br/AKdLIBasfz",
+     "vendasPeriodo": 1363
     },
     {
      "itemId": "22495036830",
@@ -107,25 +93,53 @@
      "newPrice": 25.9,
      "oldPrice": 29.77,
      "discount": 13,
-     "sales": 3454,
+     "sales": 3716,
      "rating": 4.8,
      "commission": 4.66,
-     "affiliateLink": "https://s.shopee.com.br/8KsEz5LaIg",
-     "vendasPeriodo": 216
+     "affiliateLink": "https://s.shopee.com.br/qmFyjB2xU",
+     "vendasPeriodo": 478
+    },
+    {
+     "itemId": "18997974535",
+     "shopId": "1345719405",
+     "name": "Jogo 2/4/6 Taças 340Ml Vidro Diamond Bico Jaca Abacaxi Conjunto Taça Para Água Vinho Tinto Suco Diamante Mesa Posta",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mldnylumwikm80",
+     "newPrice": 18.89,
+     "oldPrice": 49.71,
+     "discount": 62,
+     "sales": 2611,
+     "rating": 4.9,
+     "commission": 2.46,
+     "affiliateLink": "https://s.shopee.com.br/8VBh6ohrOo",
+     "vendasPeriodo": 375
     },
     {
      "itemId": "22499247158",
      "shopId": "408715442",
      "name": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
      "image": "https://cf.shopee.com.br/file/sg-11134201-81zvk-mik9ovwbhszk62",
-     "newPrice": 31.99,
-     "oldPrice": 58.16,
-     "discount": 45,
-     "sales": 1737,
+     "newPrice": 32.99,
+     "oldPrice": 57.88,
+     "discount": 43,
+     "sales": 1829,
      "rating": 4.6,
-     "commission": 8.96,
-     "affiliateLink": "https://s.shopee.com.br/5VY3bsWN2r",
-     "vendasPeriodo": 101
+     "commission": 9.24,
+     "affiliateLink": "https://s.shopee.com.br/1gLMyG7sGd",
+     "vendasPeriodo": 180
+    },
+    {
+     "itemId": "23194976249",
+     "shopId": "294340120",
+     "name": "3 Regata Feminina Alcinha Blusa Feminina Alcinha Suplex",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-823r1-mounic2kxk3w10",
+     "newPrice": 38.8,
+     "oldPrice": 38.8,
+     "discount": 0,
+     "sales": 4464,
+     "rating": 4.8,
+     "commission": 1.16,
+     "affiliateLink": "https://s.shopee.com.br/5qAvvus0o2",
+     "vendasPeriodo": 14
     },
     {
      "itemId": "58260237454",
@@ -135,24 +149,10 @@
      "newPrice": 25.9,
      "oldPrice": 39.85,
      "discount": 35,
-     "sales": 697,
+     "sales": 693,
      "rating": 4.9,
      "commission": 5.96,
      "affiliateLink": "https://s.shopee.com.br/1gLJdcUpuK",
-     "vendasPeriodo": 0
-    },
-    {
-     "itemId": "22898373049",
-     "shopId": "1434695436",
-     "name": "Espelho Orgânico 120X50cm e 95x40cm Lapidado Moderno Grande Forms C/ SUPORTE ou LED TOUCH (FORM SUPORTE) OU LED",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mslrmo2fppfq1b",
-     "newPrice": 79.99,
-     "oldPrice": 119.39,
-     "discount": 33,
-     "sales": 8373,
-     "rating": 4.9,
-     "commission": 10.4,
-     "affiliateLink": "https://s.shopee.com.br/2VuQd9RfDZ",
      "vendasPeriodo": 0
     }
    ],
@@ -165,25 +165,11 @@
      "newPrice": 10,
      "oldPrice": 30.3,
      "discount": 67,
-     "sales": 22121,
+     "sales": 23227,
      "rating": 4.6,
      "commission": 0.7,
      "affiliateLink": "https://s.shopee.com.br/1W1tRL4GU5",
-     "vendasPeriodo": 4408
-    },
-    {
-     "itemId": "27794250681",
-     "shopId": "313660590",
-     "name": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
-     "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
-     "newPrice": 17.23,
-     "oldPrice": 33.13,
-     "discount": 48,
-     "sales": 25342,
-     "rating": 4.8,
-     "commission": 1.9,
-     "affiliateLink": "https://s.shopee.com.br/AKdHxZWdZ8",
-     "vendasPeriodo": 1429
+     "vendasPeriodo": 4679
     },
     {
      "itemId": "22394412338",
@@ -193,11 +179,11 @@
      "newPrice": 10,
      "oldPrice": 25,
      "discount": 60,
-     "sales": 25043,
+     "sales": 25729,
      "rating": 4.8,
      "commission": 0.3,
      "affiliateLink": "https://s.shopee.com.br/Lpw3C8hqk",
-     "vendasPeriodo": 1371
+     "vendasPeriodo": 1841
     },
     {
      "itemId": "23299372913",
@@ -207,11 +193,11 @@
      "newPrice": 16.49,
      "oldPrice": 31.71,
      "discount": 48,
-     "sales": 18027,
+     "sales": 18785,
      "rating": 4.9,
      "commission": 1.48,
-     "affiliateLink": "https://s.shopee.com.br/7fcYBrO7e6",
-     "vendasPeriodo": 1020
+     "affiliateLink": "https://s.shopee.com.br/AAJv5sbW0u",
+     "vendasPeriodo": 1566
     },
     {
      "itemId": "22893873080",
@@ -221,25 +207,25 @@
      "newPrice": 15.89,
      "oldPrice": 15.89,
      "discount": 0,
-     "sales": 16879,
+     "sales": 17880,
      "rating": 4.8,
      "commission": 0.95,
      "affiliateLink": "https://s.shopee.com.br/BWVqt9LBh",
-     "vendasPeriodo": 758
+     "vendasPeriodo": 1516
     },
     {
-     "itemId": "23798560672",
-     "shopId": "1220444950",
-     "name": "Kit 1 ou 2 Unidades de Veda Porta Ajustável Protetor Rolinho Impermeável 80cm 90cm 100cm",
-     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma693p5yqv0h22",
-     "newPrice": 12.89,
-     "oldPrice": 18.96,
-     "discount": 32,
-     "sales": 25503,
+     "itemId": "27794250681",
+     "shopId": "313660590",
+     "name": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
+     "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
+     "newPrice": 17.23,
+     "oldPrice": 33.13,
+     "discount": 48,
+     "sales": 25608,
      "rating": 4.8,
-     "commission": 0.39,
-     "affiliateLink": "https://s.shopee.com.br/qmCe76npt",
-     "vendasPeriodo": 685
+     "commission": 1.9,
+     "affiliateLink": "https://s.shopee.com.br/AKdHxZWdZ8",
+     "vendasPeriodo": 1265
     },
     {
      "itemId": "58200253216",
@@ -249,25 +235,11 @@
      "newPrice": 30.9,
      "oldPrice": 90.88,
      "discount": 66,
-     "sales": 29355,
+     "sales": 29854,
      "rating": 4.5,
      "commission": 5.56,
      "affiliateLink": "https://s.shopee.com.br/W9MFV84Vn",
-     "vendasPeriodo": 676
-    },
-    {
-     "itemId": "21899049199",
-     "shopId": "1064487211",
-     "name": "1/2 Fita Dupla Face 1/3/5/10 Metro Extra Forte Transparente NanoGel Silicone Adesiva Cola na Parede Móvel Porta",
-     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyy34vwbez394d",
-     "newPrice": 10,
-     "oldPrice": 22.73,
-     "discount": 56,
-     "sales": 19420,
-     "rating": 4.8,
-     "commission": 0.3,
-     "affiliateLink": "https://s.shopee.com.br/2Lb0Qs15nK",
-     "vendasPeriodo": 617
+     "vendasPeriodo": 1020
     },
     {
      "itemId": "58264166883",
@@ -277,25 +249,53 @@
      "newPrice": 21,
      "oldPrice": 39.62,
      "discount": 47,
-     "sales": 11880,
+     "sales": 12312,
      "rating": 4.7,
      "commission": 1.05,
      "affiliateLink": "https://s.shopee.com.br/6AnkP7cIRS",
-     "vendasPeriodo": 595
+     "vendasPeriodo": 876
     },
     {
-     "itemId": "20699892486",
-     "shopId": "1547995492",
-     "name": "Sapateira 4/5 Andares Organizador de Sapatos Tênis 8/10 Pares Desmontável Multiuso para Sapatos, Livros e Brinquedos",
-     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhm77p5j0ruu03",
-     "newPrice": 18.33,
-     "oldPrice": 40.73,
-     "discount": 55,
-     "sales": 4226,
-     "rating": 4.6,
-     "commission": 0.55,
-     "affiliateLink": "https://s.shopee.com.br/9KkklqgpP0",
-     "vendasPeriodo": 519
+     "itemId": "23398892792",
+     "shopId": "1223641329",
+     "name": "Pasta Sanfonada A4 12 Divisórias com Elástico em Polipropileno Escolar e Escritório",
+     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-meligd367qipdc",
+     "newPrice": 11.88,
+     "oldPrice": 37.13,
+     "discount": 68,
+     "sales": 10297,
+     "rating": 4.9,
+     "commission": 0.36,
+     "affiliateLink": "https://s.shopee.com.br/8KsDZt53O0",
+     "vendasPeriodo": 860
+    },
+    {
+     "itemId": "18997733881",
+     "shopId": "1298353671",
+     "name": "1/2/3 Fita Selante De Pvc À Prova D 'Água Para Cozinha / Banheiro / Banheira Loong",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-7rdw7-lxwpelq33qi1a3",
+     "newPrice": 10,
+     "oldPrice": 16.67,
+     "discount": 40,
+     "sales": 13806,
+     "rating": 4.7,
+     "commission": 0.3,
+     "affiliateLink": "https://s.shopee.com.br/9KkmAwQF19",
+     "vendasPeriodo": 845
+    },
+    {
+     "itemId": "21899049199",
+     "shopId": "1064487211",
+     "name": "1/2 Fita Dupla Face 1/3/5/10 Metro Extra Forte Transparente NanoGel Silicone Adesiva Cola na Parede Móvel Porta",
+     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyy34vwbez394d",
+     "newPrice": 10,
+     "oldPrice": 22.73,
+     "discount": 56,
+     "sales": 19812,
+     "rating": 4.8,
+     "commission": 0.3,
+     "affiliateLink": "https://s.shopee.com.br/2Lb0Qs15nK",
+     "vendasPeriodo": 789
     }
    ],
    "beauty": [
@@ -307,81 +307,11 @@
      "newPrice": 29.9,
      "oldPrice": 36.91,
      "discount": 19,
-     "sales": 33930,
+     "sales": 36825,
      "rating": 4.9,
      "commission": 4.49,
      "affiliateLink": "https://s.shopee.com.br/8KsDZurWlA",
-     "vendasPeriodo": 6338
-    },
-    {
-     "itemId": "58212716558",
-     "shopId": "1855095856",
-     "name": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
-     "newPrice": 36.9,
-     "oldPrice": 60.49,
-     "discount": 39,
-     "sales": 40612,
-     "rating": 4.9,
-     "commission": 9.59,
-     "affiliateLink": "https://s.shopee.com.br/5qAu0UV6Mx",
-     "vendasPeriodo": 1845
-    },
-    {
-     "itemId": "25293647491",
-     "shopId": "457864097",
-     "name": "Celimax The Vita A Retinal Shot Tightening Booster 15ml",
-     "image": "https://cf.shopee.com.br/file/sg-11134207-825ai-mr9pynhmd43k22",
-     "newPrice": 136.5,
-     "oldPrice": 220.16,
-     "discount": 38,
-     "sales": 14879,
-     "rating": 5,
-     "commission": 35.49,
-     "affiliateLink": "https://s.shopee.com.br/8VBdmDqtQD",
-     "vendasPeriodo": 1326
-    },
-    {
-     "itemId": "29374862474",
-     "shopId": "920292999",
-     "name": "CELIMAX The Vita A Retinal Shot Tightening Booster, 15ml",
-     "image": "https://cf.shopee.com.br/file/sg-11134207-825a0-mrgw6qqrtvk16b",
-     "newPrice": 136.5,
-     "oldPrice": 136.5,
-     "discount": 0,
-     "sales": 9366,
-     "rating": 5,
-     "commission": 38.22,
-     "affiliateLink": "https://s.shopee.com.br/9fNbAMmS3Y",
-     "vendasPeriodo": 1245
-    },
-    {
-     "itemId": "58254438880",
-     "shopId": "495151609",
-     "name": "Kit 1x à 3x Pomadas Cera Caramelito 80g Infinity Classe A - Antifrizz Penteados Modela Alta Fixação Hidrata os Fios Fox",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mq5gzlvr8kcj7a",
-     "newPrice": 23.17,
-     "oldPrice": 23.17,
-     "discount": 0,
-     "sales": 29735,
-     "rating": 4.8,
-     "commission": 1.62,
-     "affiliateLink": "https://s.shopee.com.br/9ph1MguDDp",
-     "vendasPeriodo": 1054
-    },
-    {
-     "itemId": "52908490120",
-     "shopId": "1006215031",
-     "name": " Bastão de Sombra com Textura Suave, Fácil de Misturar, Longa Duração, Impermeável e Portátil para Maquiagem dos Olhos",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-8258v-mukcpdcmn20z04",
-     "newPrice": 14.29,
-     "oldPrice": 68.05,
-     "discount": 79,
-     "sales": 5902,
-     "rating": 4.7,
-     "commission": 1.86,
-     "affiliateLink": "https://s.shopee.com.br/2BHaEZkCmj",
-     "vendasPeriodo": 993
+     "vendasPeriodo": 8084
     },
     {
      "itemId": "58208444702",
@@ -391,39 +321,109 @@
      "newPrice": 75.59,
      "oldPrice": 107.99,
      "discount": 30,
-     "sales": 5579,
+     "sales": 7262,
      "rating": 4.9,
      "commission": 2.27,
      "affiliateLink": "https://s.shopee.com.br/LpxSRo0k4",
-     "vendasPeriodo": 810
+     "vendasPeriodo": 2508
+    },
+    {
+     "itemId": "25293647491",
+     "shopId": "457864097",
+     "name": "Celimax The Vita A Retinal Shot Tightening Booster 15ml",
+     "image": "https://cf.shopee.com.br/file/sg-11134207-825ai-mr9pynhmd43k22",
+     "newPrice": 136.49,
+     "oldPrice": 220.15,
+     "discount": 38,
+     "sales": 15555,
+     "rating": 5,
+     "commission": 38.22,
+     "affiliateLink": "https://s.shopee.com.br/8VBdmDqtQD",
+     "vendasPeriodo": 1457
+    },
+    {
+     "itemId": "29374862474",
+     "shopId": "920292999",
+     "name": "CELIMAX The Vita A Retinal Shot Tightening Booster, 15ml",
+     "image": "https://cf.shopee.com.br/file/sg-11134207-825a0-mrgw6qqrtvk16b",
+     "newPrice": 136.5,
+     "oldPrice": 136.5,
+     "discount": 0,
+     "sales": 9874,
+     "rating": 5,
+     "commission": 38.22,
+     "affiliateLink": "https://s.shopee.com.br/9fNbAMmS3Y",
+     "vendasPeriodo": 1399
+    },
+    {
+     "itemId": "58212716558",
+     "shopId": "1855095856",
+     "name": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+     "newPrice": 36.9,
+     "oldPrice": 60.49,
+     "discount": 39,
+     "sales": 40939,
+     "rating": 4.9,
+     "commission": 9.59,
+     "affiliateLink": "https://s.shopee.com.br/2VuTxn4hZi",
+     "vendasPeriodo": 1393
+    },
+    {
+     "itemId": "52908490120",
+     "shopId": "1006215031",
+     "name": " Bastão de Sombra com Textura Suave, Fácil de Misturar, Longa Duração, Impermeável e Portátil para Maquiagem dos Olhos",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-8258v-mukcpdcmn20z04",
+     "newPrice": 14.29,
+     "oldPrice": 68.05,
+     "discount": 79,
+     "sales": 6451,
+     "rating": 4.7,
+     "commission": 1.86,
+     "affiliateLink": "https://s.shopee.com.br/2BHaEZkCmj",
+     "vendasPeriodo": 1332
+    },
+    {
+     "itemId": "58254438880",
+     "shopId": "495151609",
+     "name": "Kit 1x à 3x Pomadas Cera Caramelito 80g Infinity Classe A - Antifrizz Penteados Modela Alta Fixação Hidrata os Fios Fox",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mq5gzlvr8kcj7a",
+     "newPrice": 23.17,
+     "oldPrice": 23.17,
+     "discount": 0,
+     "sales": 30263,
+     "rating": 4.8,
+     "commission": 1.62,
+     "affiliateLink": "https://s.shopee.com.br/9ph1MguDDp",
+     "vendasPeriodo": 1072
+    },
+    {
+     "itemId": "23993471317",
+     "shopId": "1347491961",
+     "name": "BB CreamBase/Corretivo com Esponja com Formato de Cogumelo Base Clareador Maquiagem Creme Clareador Cor Marfim e Natural",
+     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jvmgodmffube",
+     "newPrice": 27.59,
+     "oldPrice": 35.37,
+     "discount": 22,
+     "sales": 29471,
+     "rating": 4.9,
+     "commission": 2.21,
+     "affiliateLink": "https://s.shopee.com.br/3qPoDddrOh",
+     "vendasPeriodo": 983
     },
     {
      "itemId": "18866975811",
      "shopId": "457864097",
      "name": "beauty of joseon revive eye serum ginseng + retinal 10ml [mini] / 30ml [original]",
      "image": "https://cf.shopee.com.br/file/sg-11134207-8259u-mrqkxrp0z85if5",
-     "newPrice": 29.68,
-     "oldPrice": 29.68,
-     "discount": 0,
-     "sales": 5990,
+     "newPrice": 38.97,
+     "oldPrice": 194.85,
+     "discount": 80,
+     "sales": 6312,
      "rating": 5,
-     "commission": 7.12,
+     "commission": 9.35,
      "affiliateLink": "https://s.shopee.com.br/5LEc0P2wqs",
-     "vendasPeriodo": 740
-    },
-    {
-     "itemId": "49512792618",
-     "shopId": "920292999",
-     "name": "[NEW] Celimax Retinal Shot Tightening Dual Cream, 50mL",
-     "image": "https://cf.shopee.com.br/file/sg-11134207-8259f-mrid3qhecl502d",
-     "newPrice": 193.05,
-     "oldPrice": 193.05,
-     "discount": 0,
-     "sales": 5412,
-     "rating": 5,
-     "commission": 54.05,
-     "affiliateLink": "https://s.shopee.com.br/2VuS2QflLR",
-     "vendasPeriodo": 723
+     "vendasPeriodo": 839
     },
     {
      "itemId": "28895533623",
@@ -433,11 +433,11 @@
      "newPrice": 39.65,
      "oldPrice": 39.65,
      "discount": 0,
-     "sales": 6448,
+     "sales": 6787,
      "rating": 5,
      "commission": 11.1,
      "affiliateLink": "https://s.shopee.com.br/5qAsbK12px",
-     "vendasPeriodo": 639
+     "vendasPeriodo": 770
     }
    ],
    "tech": [
@@ -449,11 +449,11 @@
      "newPrice": 21.53,
      "oldPrice": 97.86,
      "discount": 78,
-     "sales": 12977,
+     "sales": 13679,
      "rating": 4.9,
      "commission": 0.65,
      "affiliateLink": "https://s.shopee.com.br/50blbolKQn",
-     "vendasPeriodo": 2655
+     "vendasPeriodo": 2965
     },
     {
      "itemId": "14241654483",
@@ -463,11 +463,11 @@
      "newPrice": 15.99,
      "oldPrice": 30.17,
      "discount": 47,
-     "sales": 12007,
+     "sales": 12553,
      "rating": 4.6,
      "commission": 2.4,
      "affiliateLink": "https://s.shopee.com.br/7fcWmjx7CW",
-     "vendasPeriodo": 1713
+     "vendasPeriodo": 1902
     },
     {
      "itemId": "46961279852",
@@ -477,11 +477,11 @@
      "newPrice": 54.99,
      "oldPrice": 69.61,
      "discount": 21,
-     "sales": 5385,
+     "sales": 5708,
      "rating": 4.8,
      "commission": 1.65,
      "affiliateLink": "https://s.shopee.com.br/80FNBMZRbf",
-     "vendasPeriodo": 1007
+     "vendasPeriodo": 1179
     },
     {
      "itemId": "22491618254",
@@ -491,25 +491,11 @@
      "newPrice": 22.99,
      "oldPrice": 58.95,
      "discount": 61,
-     "sales": 8105,
+     "sales": 8346,
      "rating": 4.7,
      "commission": 1.61,
      "affiliateLink": "https://s.shopee.com.br/9KkklmUpe7",
-     "vendasPeriodo": 870
-    },
-    {
-     "itemId": "21798200941",
-     "shopId": "1396355892",
-     "name": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-7rav0-mairf8w1nd37d7",
-     "newPrice": 21.98,
-     "oldPrice": 35.45,
-     "discount": 38,
-     "sales": 11203,
-     "rating": 4.8,
-     "commission": 0.66,
-     "affiliateLink": "https://s.shopee.com.br/2qXH1ptZpS",
-     "vendasPeriodo": 781
+     "vendasPeriodo": 928
     },
     {
      "itemId": "22092236916",
@@ -519,39 +505,39 @@
      "newPrice": 9.9,
      "oldPrice": 26.05,
      "discount": 62,
-     "sales": 4726,
+     "sales": 5024,
      "rating": 4.9,
      "commission": 2.28,
      "affiliateLink": "https://s.shopee.com.br/W9MFZOOkT",
-     "vendasPeriodo": 494
+     "vendasPeriodo": 705
+    },
+    {
+     "itemId": "21798200941",
+     "shopId": "1396355892",
+     "name": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-7rav0-mairf8w1nd37d7",
+     "newPrice": 21.98,
+     "oldPrice": 35.45,
+     "discount": 38,
+     "sales": 11214,
+     "rating": 4.8,
+     "commission": 0.66,
+     "affiliateLink": "https://s.shopee.com.br/2qXH1ptZpS",
+     "vendasPeriodo": 694
     },
     {
      "itemId": "22793522469",
      "shopId": "1259086167",
      "name": "Carregador Power Bank 20000mah Portátil de celular Universal Saida 4 Cabos",
      "image": "https://cf.shopee.com.br/file/sg-11134201-7rccx-m68318dpfs2m0a",
-     "newPrice": 59.99,
-     "oldPrice": 130.41,
+     "newPrice": 59.98,
+     "oldPrice": 130.39,
      "discount": 54,
-     "sales": 1923,
+     "sales": 2142,
      "rating": 4.7,
      "commission": 1.8,
      "affiliateLink": "https://s.shopee.com.br/1BP32nLrOf",
-     "vendasPeriodo": 407
-    },
-    {
-     "itemId": "22793143320",
-     "shopId": "1078448836",
-     "name": "Película Privacidade Cerâmica Fosca Para iPhone 11 a 18 - Não Quebra",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-7rdvk-lxmn4lazmv7uad",
-     "newPrice": 15.28,
-     "oldPrice": 15.28,
-     "discount": 0,
-     "sales": 4838,
-     "rating": 4.8,
-     "commission": 0.46,
-     "affiliateLink": "https://s.shopee.com.br/6Anizz2pF9",
-     "vendasPeriodo": 265
+     "vendasPeriodo": 614
     },
     {
      "itemId": "22594276889",
@@ -561,11 +547,25 @@
      "newPrice": 19.9,
      "oldPrice": 49.75,
      "discount": 60,
-     "sales": 4912,
+     "sales": 5138,
      "rating": 4.6,
      "commission": 0.6,
      "affiliateLink": "https://s.shopee.com.br/BWVqxPfQR",
-     "vendasPeriodo": 249
+     "vendasPeriodo": 440
+    },
+    {
+     "itemId": "43050661409",
+     "shopId": "473616631",
+     "name": "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade Red Girl Titorion",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820l4-murqr7kyornme5",
+     "newPrice": 63.48,
+     "oldPrice": 99.19,
+     "discount": 36,
+     "sales": 2452,
+     "rating": 5,
+     "commission": 10.79,
+     "affiliateLink": "https://s.shopee.com.br/9KkkloUMu3",
+     "vendasPeriodo": 385
     },
     {
      "itemId": "22598826303",
@@ -575,11 +575,11 @@
      "newPrice": 79.49,
      "oldPrice": 130.31,
      "discount": 39,
-     "sales": 2454,
+     "sales": 2538,
      "rating": 4.8,
      "commission": 2.38,
      "affiliateLink": "https://s.shopee.com.br/8KsDZyYAvh",
-     "vendasPeriodo": 223
+     "vendasPeriodo": 277
     }
    ],
    "style": [
@@ -591,11 +591,11 @@
      "newPrice": 18.99,
      "oldPrice": 18.99,
      "discount": 0,
-     "sales": 5902,
+     "sales": 6240,
      "rating": 4.7,
      "commission": 0.57,
      "affiliateLink": "https://s.shopee.com.br/5VY2CnvQBP",
-     "vendasPeriodo": 709
+     "vendasPeriodo": 959
     },
     {
      "itemId": "58204813363",
@@ -605,25 +605,11 @@
      "newPrice": 39.99,
      "oldPrice": 90.89,
      "discount": 56,
-     "sales": 9924,
+     "sales": 10092,
      "rating": 4.8,
      "commission": 1.2,
      "affiliateLink": "https://s.shopee.com.br/Lpw3IolFU",
-     "vendasPeriodo": 681
-    },
-    {
-     "itemId": "54505641752",
-     "shopId": "303419140",
-     "name": "Tênis Infantil Casual Escolar Envio Rápido",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-8262m-mk3x9648hybs79",
-     "newPrice": 39.89,
-     "oldPrice": 65.39,
-     "discount": 39,
-     "sales": 9746,
-     "rating": 4.9,
-     "commission": 3.19,
-     "affiliateLink": "https://s.shopee.com.br/AUwi9zcO2H",
-     "vendasPeriodo": 562
+     "vendasPeriodo": 732
     },
     {
      "itemId": "21399069053",
@@ -633,53 +619,39 @@
      "newPrice": 18.72,
      "oldPrice": 41.6,
      "discount": 55,
-     "sales": 7546,
+     "sales": 7841,
      "rating": 4.7,
      "commission": 4.49,
      "affiliateLink": "https://s.shopee.com.br/9V4Ay9gC43",
-     "vendasPeriodo": 554
-    },
-    {
-     "itemId": "41628916751",
-     "shopId": "1167191968",
-     "name": "Vestido Infantil Luxo Premium Menina",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mmn941fatkp0c1",
-     "newPrice": 36.9,
-     "oldPrice": 55.07,
-     "discount": 33,
-     "sales": 3212,
-     "rating": 4.9,
-     "commission": 1.11,
-     "affiliateLink": "https://s.shopee.com.br/70MpzYPNjB",
-     "vendasPeriodo": 522
+     "vendasPeriodo": 683
     },
     {
      "itemId": "20699892486",
      "shopId": "1547995492",
      "name": "Sapateira 4/5 Andares Organizador de Sapatos Tênis 8/10 Pares Desmontável Multiuso para Sapatos, Livros e Brinquedos",
      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhm77p5j0ruu03",
-     "newPrice": 18.33,
-     "oldPrice": 40.73,
+     "newPrice": 19.59,
+     "oldPrice": 43.53,
      "discount": 55,
-     "sales": 4226,
+     "sales": 4406,
      "rating": 4.6,
-     "commission": 0.55,
+     "commission": 0.59,
      "affiliateLink": "https://s.shopee.com.br/9KkklqgpP0",
-     "vendasPeriodo": 519
+     "vendasPeriodo": 638
     },
     {
-     "itemId": "22498946077",
-     "shopId": "1384683547",
-     "name": "Vestido Feminino Regata com Fenda Lateral Canelado Midi",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mobvutq4esjqbb",
-     "newPrice": 29.81,
-     "oldPrice": 41.99,
+     "itemId": "41628916751",
+     "shopId": "1167191968",
+     "name": "Vestido Infantil Luxo Premium Menina",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mmn941fatkp0c1",
+     "newPrice": 38.9,
+     "oldPrice": 54.79,
      "discount": 29,
-     "sales": 4250,
-     "rating": 4.5,
-     "commission": 5.07,
-     "affiliateLink": "https://s.shopee.com.br/9fNbASFEJx",
-     "vendasPeriodo": 465
+     "sales": 3423,
+     "rating": 4.9,
+     "commission": 1.17,
+     "affiliateLink": "https://s.shopee.com.br/70MpzYPNjB",
+     "vendasPeriodo": 634
     },
     {
      "itemId": "58220381792",
@@ -689,25 +661,11 @@
      "newPrice": 42.9,
      "oldPrice": 55,
      "discount": 22,
-     "sales": 2685,
+     "sales": 2812,
      "rating": 4.6,
      "commission": 5.58,
      "affiliateLink": "https://s.shopee.com.br/3qPoDjbR9N",
-     "vendasPeriodo": 397
-    },
-    {
-     "itemId": "23091236584",
-     "shopId": "1002135077",
-     "name": "Tênis Feminino Masculino Diker Esportivo Caminhada Academia",
-     "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgv5e9fc3x6e20",
-     "newPrice": 34.99,
-     "oldPrice": 38.88,
-     "discount": 10,
-     "sales": 6235,
-     "rating": 4.7,
-     "commission": 2.45,
-     "affiliateLink": "https://s.shopee.com.br/AKdHxgd1NE",
-     "vendasPeriodo": 349
+     "vendasPeriodo": 456
     },
     {
      "itemId": "23998943440",
@@ -717,11 +675,53 @@
      "newPrice": 39.99,
      "oldPrice": 70.16,
      "discount": 43,
-     "sales": 4690,
+     "sales": 4807,
      "rating": 4.9,
      "commission": 6,
      "affiliateLink": "https://s.shopee.com.br/9V4Ay9Frew",
-     "vendasPeriodo": 330
+     "vendasPeriodo": 412
+    },
+    {
+     "itemId": "54505641752",
+     "shopId": "303419140",
+     "name": "Tênis Infantil Casual Escolar Envio Rápido",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-8262m-mk3x9648hybs79",
+     "newPrice": 39.89,
+     "oldPrice": 65.39,
+     "discount": 39,
+     "sales": 9785,
+     "rating": 4.9,
+     "commission": 3.19,
+     "affiliateLink": "https://s.shopee.com.br/AUwi9zcO2H",
+     "vendasPeriodo": 400
+    },
+    {
+     "itemId": "22999554154",
+     "shopId": "454997427",
+     "name": "Tenis StreetLife StreetWear Famoso Casual Diversas Cores",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mpm90m0mxfr468",
+     "newPrice": 143.96,
+     "oldPrice": 319.91,
+     "discount": 55,
+     "sales": 3467,
+     "rating": 4.9,
+     "commission": 20.15,
+     "affiliateLink": "https://s.shopee.com.br/BWVr0Fj0q",
+     "vendasPeriodo": 389
+    },
+    {
+     "itemId": "23091236584",
+     "shopId": "1002135077",
+     "name": "Tênis Feminino Masculino Diker Esportivo Caminhada Academia",
+     "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgv5e9fc3x6e20",
+     "newPrice": 34.99,
+     "oldPrice": 38.88,
+     "discount": 10,
+     "sales": 6327,
+     "rating": 4.7,
+     "commission": 2.45,
+     "affiliateLink": "https://s.shopee.com.br/AKdHxgd1NE",
+     "vendasPeriodo": 367
     }
    ]
   }
@@ -730,7 +730,7 @@
   "dias": 30,
   "diasMedidos": 30,
   "completo": true,
-  "desde": "2026-11-29",
+  "desde": "2026-11-30",
   "segmentos": {
    "geral": [
     {
@@ -741,11 +741,11 @@
      "newPrice": 8.59,
      "oldPrice": 15.34,
      "discount": 44,
-     "sales": 50869,
+     "sales": 50548,
      "rating": 4.8,
      "commission": 1.55,
-     "affiliateLink": "https://s.shopee.com.br/AKdJMlDyEs",
-     "vendasPeriodo": 28947
+     "affiliateLink": "https://s.shopee.com.br/1W1wlx8VbY",
+     "vendasPeriodo": 26472
     },
     {
      "itemId": "58212716558",
@@ -755,11 +755,11 @@
      "newPrice": 36.9,
      "oldPrice": 60.49,
      "discount": 39,
-     "sales": 40612,
+     "sales": 40939,
      "rating": 4.9,
      "commission": 9.59,
-     "affiliateLink": "https://s.shopee.com.br/5qAu0UV6Mx",
-     "vendasPeriodo": 9455
+     "affiliateLink": "https://s.shopee.com.br/2VuTxn4hZi",
+     "vendasPeriodo": 10075
     },
     {
      "itemId": "23299372913",
@@ -769,11 +769,11 @@
      "newPrice": 16.49,
      "oldPrice": 31.71,
      "discount": 48,
-     "sales": 18027,
+     "sales": 18785,
      "rating": 4.9,
      "commission": 1.48,
-     "affiliateLink": "https://s.shopee.com.br/7fcYBrO7e6",
-     "vendasPeriodo": 1501
+     "affiliateLink": "https://s.shopee.com.br/AAJv5sbW0u",
+     "vendasPeriodo": 2793
     },
     {
      "itemId": "58256439593",
@@ -783,10 +783,10 @@
      "newPrice": 16.49,
      "oldPrice": 31.71,
      "discount": 48,
-     "sales": 51163,
+     "sales": 51123,
      "rating": 4.9,
      "commission": 1.48,
-     "affiliateLink": "https://s.shopee.com.br/30qhE5yYR0",
+     "affiliateLink": "https://s.shopee.com.br/5VY5XItHTw",
      "vendasPeriodo": 0
     },
     {
@@ -797,10 +797,24 @@
      "newPrice": 34.9,
      "oldPrice": 57.21,
      "discount": 39,
-     "sales": 7193,
+     "sales": 7361,
      "rating": 4.9,
      "commission": 1.05,
-     "affiliateLink": "https://s.shopee.com.br/7pvyOANUJ9",
+     "affiliateLink": "https://s.shopee.com.br/907xhjfxNr",
+     "vendasPeriodo": 0
+    },
+    {
+     "itemId": "58265157481",
+     "shopId": "1832291532",
+     "name": "Escova de Limpeza de Cozinha 2 em 1 com Dispenser de Sabão Lava Louça e Panelas Sem Esforço",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-8258r-mr7oaqamszd17b",
+     "newPrice": 8.99,
+     "oldPrice": 8.99,
+     "discount": 0,
+     "sales": 7678,
+     "rating": 4.5,
+     "commission": 0.72,
+     "affiliateLink": "https://s.shopee.com.br/BWZBVDaJQ",
      "vendasPeriodo": 0
     },
     {
@@ -811,10 +825,10 @@
      "newPrice": 26.99,
      "oldPrice": 69.21,
      "discount": 61,
-     "sales": 14436,
+     "sales": 13602,
      "rating": 4.9,
      "commission": 4.86,
-     "affiliateLink": "https://s.shopee.com.br/2Lb1q3iQTa",
+     "affiliateLink": "https://s.shopee.com.br/4qIOk4voqO",
      "vendasPeriodo": 0
     }
    ],
@@ -827,11 +841,11 @@
      "newPrice": 8.59,
      "oldPrice": 15.34,
      "discount": 44,
-     "sales": 50869,
+     "sales": 50548,
      "rating": 4.8,
      "commission": 1.55,
-     "affiliateLink": "https://s.shopee.com.br/AKdJMlDyEs",
-     "vendasPeriodo": 28947
+     "affiliateLink": "https://s.shopee.com.br/1W1wlx8VbY",
+     "vendasPeriodo": 26472
     },
     {
      "itemId": "22494391164",
@@ -841,67 +855,11 @@
      "newPrice": 10,
      "oldPrice": 14.93,
      "discount": 33,
-     "sales": 50585,
+     "sales": 50746,
      "rating": 4.8,
      "commission": 1.3,
      "affiliateLink": "https://s.shopee.com.br/3g6O1Jw15C",
-     "vendasPeriodo": 19715
-    },
-    {
-     "itemId": "21198286873",
-     "shopId": "631587058",
-     "name": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
-     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0",
-     "newPrice": 27.3,
-     "oldPrice": 39,
-     "discount": 30,
-     "sales": 28625,
-     "rating": 4.8,
-     "commission": 2.73,
-     "affiliateLink": "https://s.shopee.com.br/50blblqwNa",
-     "vendasPeriodo": 12664
-    },
-    {
-     "itemId": "58200253216",
-     "shopId": "1662989296",
-     "name": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
-     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
-     "newPrice": 30.9,
-     "oldPrice": 90.88,
-     "discount": 66,
-     "sales": 29355,
-     "rating": 4.5,
-     "commission": 5.56,
-     "affiliateLink": "https://s.shopee.com.br/W9MFV84Vn",
-     "vendasPeriodo": 11954
-    },
-    {
-     "itemId": "16692338189",
-     "shopId": "552896405",
-     "name": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
-     "newPrice": 12.79,
-     "oldPrice": 29.74,
-     "discount": 57,
-     "sales": 55618,
-     "rating": 4.9,
-     "commission": 0.64,
-     "affiliateLink": "https://s.shopee.com.br/3BA7QOxv63",
-     "vendasPeriodo": 11636
-    },
-    {
-     "itemId": "22698377160",
-     "shopId": "1265597786",
-     "name": "Kit 10 Petisqueira Barquinha Canoa Petiscos Churrasco Festa Frios Para Servir Amendoim Caldo Branca",
-     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg45udk2lyio40",
-     "newPrice": 19.98,
-     "oldPrice": 19.98,
-     "discount": 0,
-     "sales": 24927,
-     "rating": 4.8,
-     "commission": 2,
-     "affiliateLink": "https://s.shopee.com.br/115cqQ6AUw",
-     "vendasPeriodo": 10386
+     "vendasPeriodo": 19469
     },
     {
      "itemId": "18498287249",
@@ -911,39 +869,53 @@
      "newPrice": 10,
      "oldPrice": 30.3,
      "discount": 67,
-     "sales": 22121,
+     "sales": 23227,
      "rating": 4.6,
      "commission": 0.7,
      "affiliateLink": "https://s.shopee.com.br/1W1tRL4GU5",
-     "vendasPeriodo": 9745
+     "vendasPeriodo": 11872
     },
     {
-     "itemId": "20199206047",
-     "shopId": "811879342",
-     "name": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
-     "newPrice": 209.9,
-     "oldPrice": 249.88,
-     "discount": 16,
-     "sales": 15139,
-     "rating": 4.9,
-     "commission": 6.3,
-     "affiliateLink": "https://s.shopee.com.br/W9Nehxrwm",
-     "vendasPeriodo": 7995
+     "itemId": "58200253216",
+     "shopId": "1662989296",
+     "name": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
+     "newPrice": 30.9,
+     "oldPrice": 90.88,
+     "discount": 66,
+     "sales": 29854,
+     "rating": 4.5,
+     "commission": 5.56,
+     "affiliateLink": "https://s.shopee.com.br/W9MFV84Vn",
+     "vendasPeriodo": 11711
     },
     {
-     "itemId": "23798560672",
-     "shopId": "1220444950",
-     "name": "Kit 1 ou 2 Unidades de Veda Porta Ajustável Protetor Rolinho Impermeável 80cm 90cm 100cm",
-     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma693p5yqv0h22",
-     "newPrice": 12.89,
-     "oldPrice": 18.96,
-     "discount": 32,
-     "sales": 25503,
+     "itemId": "21198286873",
+     "shopId": "631587058",
+     "name": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
+     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0",
+     "newPrice": 27.3,
+     "oldPrice": 39,
+     "discount": 30,
+     "sales": 28158,
      "rating": 4.8,
-     "commission": 0.39,
-     "affiliateLink": "https://s.shopee.com.br/qmCe76npt",
-     "vendasPeriodo": 7811
+     "commission": 2.73,
+     "affiliateLink": "https://s.shopee.com.br/50blblqwNa",
+     "vendasPeriodo": 11341
+    },
+    {
+     "itemId": "22698377160",
+     "shopId": "1265597786",
+     "name": "Kit 10 Petisqueira Barquinha Canoa Petiscos Churrasco Festa Frios Para Servir Amendoim Caldo Branca",
+     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg45udk2lyio40",
+     "newPrice": 19.98,
+     "oldPrice": 19.98,
+     "discount": 0,
+     "sales": 25129,
+     "rating": 4.8,
+     "commission": 2,
+     "affiliateLink": "https://s.shopee.com.br/115cqQ6AUw",
+     "vendasPeriodo": 10071
     },
     {
      "itemId": "22394412338",
@@ -953,11 +925,53 @@
      "newPrice": 10,
      "oldPrice": 25,
      "discount": 60,
-     "sales": 25043,
+     "sales": 25729,
      "rating": 4.8,
      "commission": 0.3,
      "affiliateLink": "https://s.shopee.com.br/Lpw3C8hqk",
-     "vendasPeriodo": 7738
+     "vendasPeriodo": 8605
+    },
+    {
+     "itemId": "23798560672",
+     "shopId": "1220444950",
+     "name": "Kit 1 ou 2 Unidades de Veda Porta Ajustável Protetor Rolinho Impermeável 80cm 90cm 100cm",
+     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma693p5yqv0h22",
+     "newPrice": 12.89,
+     "oldPrice": 18.96,
+     "discount": 32,
+     "sales": 26008,
+     "rating": 4.8,
+     "commission": 0.39,
+     "affiliateLink": "https://s.shopee.com.br/qmCe76npt",
+     "vendasPeriodo": 7829
+    },
+    {
+     "itemId": "20199206047",
+     "shopId": "811879342",
+     "name": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
+     "newPrice": 209.9,
+     "oldPrice": 249.88,
+     "discount": 16,
+     "sales": 14547,
+     "rating": 4.9,
+     "commission": 6.3,
+     "affiliateLink": "https://s.shopee.com.br/W9Nehxrwm",
+     "vendasPeriodo": 6302
+    },
+    {
+     "itemId": "58206007853",
+     "shopId": "1754908140",
+     "name": "New Star Sensor de Movimento para lâmpada Soquete E27 c sensor de presença Bivolt 110V~220V Max 60W",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820m9-moxkw2r0nb4301",
+     "newPrice": 17.95,
+     "oldPrice": 17.95,
+     "discount": 0,
+     "sales": 16996,
+     "rating": 4.9,
+     "commission": 1.97,
+     "affiliateLink": "https://s.shopee.com.br/8poUAocLbh",
+     "vendasPeriodo": 4688
     }
    ],
    "beauty": [
@@ -969,11 +983,11 @@
      "newPrice": 29.9,
      "oldPrice": 36.91,
      "discount": 19,
-     "sales": 33930,
+     "sales": 36825,
      "rating": 4.9,
      "commission": 4.49,
      "affiliateLink": "https://s.shopee.com.br/8KsDZurWlA",
-     "vendasPeriodo": 17607
+     "vendasPeriodo": 21301
     },
     {
      "itemId": "58254438880",
@@ -983,11 +997,11 @@
      "newPrice": 23.17,
      "oldPrice": 23.17,
      "discount": 0,
-     "sales": 29735,
+     "sales": 30263,
      "rating": 4.8,
      "commission": 1.62,
      "affiliateLink": "https://s.shopee.com.br/9ph1MguDDp",
-     "vendasPeriodo": 11393
+     "vendasPeriodo": 11980
     },
     {
      "itemId": "58212716558",
@@ -997,11 +1011,11 @@
      "newPrice": 36.9,
      "oldPrice": 60.49,
      "discount": 39,
-     "sales": 40612,
+     "sales": 40939,
      "rating": 4.9,
      "commission": 9.59,
-     "affiliateLink": "https://s.shopee.com.br/5qAu0UV6Mx",
-     "vendasPeriodo": 9455
+     "affiliateLink": "https://s.shopee.com.br/2VuTxn4hZi",
+     "vendasPeriodo": 10075
     },
     {
      "itemId": "58254975111",
@@ -1011,25 +1025,11 @@
      "newPrice": 11.9,
      "oldPrice": 20.17,
      "discount": 41,
-     "sales": 13437,
+     "sales": 13328,
      "rating": 4.8,
      "commission": 0.36,
      "affiliateLink": "https://s.shopee.com.br/1qejpxlTSd",
-     "vendasPeriodo": 6912
-    },
-    {
-     "itemId": "58262774075",
-     "shopId": "1855095856",
-     "name": "Leave-in Sérum Capilar Para Cabelos Finos Injeção de Massa, Aumenta o Volume em 61%, Elseve Collagen Lifter 100ml",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mpmhu2skuq6905",
-     "newPrice": 37.9,
-     "oldPrice": 61.13,
-     "discount": 38,
-     "sales": 17097,
-     "rating": 5,
-     "commission": 8.34,
-     "affiliateLink": "https://s.shopee.com.br/W9NelIWCH",
-     "vendasPeriodo": 5209
+     "vendasPeriodo": 6406
     },
     {
      "itemId": "22696241891",
@@ -1039,39 +1039,11 @@
      "newPrice": 11.98,
      "oldPrice": 29.22,
      "discount": 59,
-     "sales": 10502,
+     "sales": 10746,
      "rating": 4.7,
      "commission": 0.36,
      "affiliateLink": "https://s.shopee.com.br/1BP32jo0oR",
-     "vendasPeriodo": 4551
-    },
-    {
-     "itemId": "10123516773",
-     "shopId": "502619181",
-     "name": "NIVEA Hidratante Labial Amora Shine 4,8g",
-     "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-meeb6o4j6br49c",
-     "newPrice": 23.72,
-     "oldPrice": 27.91,
-     "discount": 15,
-     "sales": 8047,
-     "rating": 5,
-     "commission": 1.42,
-     "affiliateLink": "https://s.shopee.com.br/2gDsEjf80o",
-     "vendasPeriodo": 4256
-    },
-    {
-     "itemId": "28895533623",
-     "shopId": "920292999",
-     "name": "Celimax Hydrating Calming Cica Serum Mask, 2 Options",
-     "image": "https://cf.shopee.com.br/file/sg-11134207-82594-mrqwb62eccg1ff",
-     "newPrice": 39.65,
-     "oldPrice": 39.65,
-     "discount": 0,
-     "sales": 6448,
-     "rating": 5,
-     "commission": 11.1,
-     "affiliateLink": "https://s.shopee.com.br/5qAsbK12px",
-     "vendasPeriodo": 4109
+     "vendasPeriodo": 4889
     },
     {
      "itemId": "29374862474",
@@ -1081,11 +1053,25 @@
      "newPrice": 136.5,
      "oldPrice": 136.5,
      "discount": 0,
-     "sales": 9366,
+     "sales": 9874,
      "rating": 5,
      "commission": 38.22,
      "affiliateLink": "https://s.shopee.com.br/9fNbAMmS3Y",
-     "vendasPeriodo": 3959
+     "vendasPeriodo": 4814
+    },
+    {
+     "itemId": "28895533623",
+     "shopId": "920292999",
+     "name": "Celimax Hydrating Calming Cica Serum Mask, 2 Options",
+     "image": "https://cf.shopee.com.br/file/sg-11134207-82594-mrqwb62eccg1ff",
+     "newPrice": 39.65,
+     "oldPrice": 39.65,
+     "discount": 0,
+     "sales": 6787,
+     "rating": 5,
+     "commission": 11.1,
+     "affiliateLink": "https://s.shopee.com.br/5qAsbK12px",
+     "vendasPeriodo": 4388
     },
     {
      "itemId": "22293678055",
@@ -1095,11 +1081,39 @@
      "newPrice": 20.88,
      "oldPrice": 20.88,
      "discount": 0,
-     "sales": 9637,
+     "sales": 9745,
      "rating": 4.9,
      "commission": 2.71,
      "affiliateLink": "https://s.shopee.com.br/8VBdmDM5w0",
-     "vendasPeriodo": 3664
+     "vendasPeriodo": 3551
+    },
+    {
+     "itemId": "20997654582",
+     "shopId": "1045085918",
+     "name": "Hidratante Labial Carmed Crystal Pink Rose Gold Dentadura Beijo Banana Beijinho Rosa Glitter",
+     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0ejjwwjyv1c68",
+     "newPrice": 9.99,
+     "oldPrice": 29.38,
+     "discount": 66,
+     "sales": 11885,
+     "rating": 4.9,
+     "commission": 1,
+     "affiliateLink": "https://s.shopee.com.br/9V4Ay3n5OZ",
+     "vendasPeriodo": 3531
+    },
+    {
+     "itemId": "23993471317",
+     "shopId": "1347491961",
+     "name": "BB CreamBase/Corretivo com Esponja com Formato de Cogumelo Base Clareador Maquiagem Creme Clareador Cor Marfim e Natural",
+     "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1jvmgodmffube",
+     "newPrice": 27.59,
+     "oldPrice": 35.37,
+     "discount": 22,
+     "sales": 29471,
+     "rating": 4.9,
+     "commission": 2.21,
+     "affiliateLink": "https://s.shopee.com.br/3qPoDddrOh",
+     "vendasPeriodo": 3468
     }
    ],
    "tech": [
@@ -1111,11 +1125,11 @@
      "newPrice": 21.53,
      "oldPrice": 97.86,
      "discount": 78,
-     "sales": 12977,
+     "sales": 13679,
      "rating": 4.9,
      "commission": 0.65,
      "affiliateLink": "https://s.shopee.com.br/50blbolKQn",
-     "vendasPeriodo": 7733
+     "vendasPeriodo": 8566
     },
     {
      "itemId": "14241654483",
@@ -1125,11 +1139,11 @@
      "newPrice": 15.99,
      "oldPrice": 30.17,
      "discount": 47,
-     "sales": 12007,
+     "sales": 12553,
      "rating": 4.6,
      "commission": 2.4,
      "affiliateLink": "https://s.shopee.com.br/7fcWmjx7CW",
-     "vendasPeriodo": 7636
+     "vendasPeriodo": 7937
     },
     {
      "itemId": "21798200941",
@@ -1139,11 +1153,11 @@
      "newPrice": 21.98,
      "oldPrice": 35.45,
      "discount": 38,
-     "sales": 11203,
+     "sales": 11214,
      "rating": 4.8,
      "commission": 0.66,
      "affiliateLink": "https://s.shopee.com.br/2qXH1ptZpS",
-     "vendasPeriodo": 6009
+     "vendasPeriodo": 6144
     },
     {
      "itemId": "58216407854",
@@ -1153,11 +1167,11 @@
      "newPrice": 24.88,
      "oldPrice": 59.24,
      "discount": 58,
-     "sales": 8363,
+     "sales": 8438,
      "rating": 4.7,
      "commission": 2.24,
      "affiliateLink": "https://s.shopee.com.br/7KzgO6cRhX",
-     "vendasPeriodo": 4143
+     "vendasPeriodo": 3876
     },
     {
      "itemId": "46961279852",
@@ -1167,11 +1181,11 @@
      "newPrice": 54.99,
      "oldPrice": 69.61,
      "discount": 21,
-     "sales": 5385,
+     "sales": 5708,
      "rating": 4.8,
      "commission": 1.65,
      "affiliateLink": "https://s.shopee.com.br/80FNBMZRbf",
-     "vendasPeriodo": 3400
+     "vendasPeriodo": 3687
     },
     {
      "itemId": "22693960720",
@@ -1181,39 +1195,11 @@
      "newPrice": 23.49,
      "oldPrice": 81,
      "discount": 71,
-     "sales": 6823,
+     "sales": 6805,
      "rating": 4.7,
      "commission": 2.35,
      "affiliateLink": "https://s.shopee.com.br/3Vmxp3r2Te",
-     "vendasPeriodo": 3254
-    },
-    {
-     "itemId": "23094489776",
-     "shopId": "1016009887",
-     "name": "Película 9D Cerâmica para iPhone 11 12 13 14 15 16 17 18 Pro Max | Protetor de Tela Flexível Anti-Risco",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-825at-mt6rqvpoiwaw19",
-     "newPrice": 12.11,
-     "oldPrice": 20.88,
-     "discount": 42,
-     "sales": 5771,
-     "rating": 4.9,
-     "commission": 1.57,
-     "affiliateLink": "https://s.shopee.com.br/1LiTF6LE3m",
-     "vendasPeriodo": 1604
-    },
-    {
-     "itemId": "22797599385",
-     "shopId": "883941882",
-     "name": "Fone De Ouvido Bluetooth TWS E6s / A6s Sem Fio Intra-auricular com Microfone",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mofsfdh6t79c91",
-     "newPrice": 16.88,
-     "oldPrice": 16.88,
-     "discount": 0,
-     "sales": 4211,
-     "rating": 4.7,
-     "commission": 0.51,
-     "affiliateLink": "https://s.shopee.com.br/5frSP2in5F",
-     "vendasPeriodo": 1320
+     "vendasPeriodo": 3344
     },
     {
      "itemId": "22594276889",
@@ -1223,25 +1209,53 @@
      "newPrice": 19.9,
      "oldPrice": 49.75,
      "discount": 60,
-     "sales": 4912,
+     "sales": 5138,
      "rating": 4.6,
      "commission": 0.6,
      "affiliateLink": "https://s.shopee.com.br/BWVqxPfQR",
-     "vendasPeriodo": 1245
+     "vendasPeriodo": 1530
     },
     {
-     "itemId": "23898840408",
-     "shopId": "1569423967",
-     "name": "Película Ceramica Fosca Privacidade iPhone 6 7 8 X XS 11 12 13 14 15 16 17 18 Pro Max Anti-Impacto",
-     "image": "https://cf.shopee.com.br/file/sg-11134201-824i6-mdxn5rob2hhde2",
-     "newPrice": 16.78,
-     "oldPrice": 23.97,
-     "discount": 30,
-     "sales": 5871,
-     "rating": 4.8,
-     "commission": 2.18,
-     "affiliateLink": "https://s.shopee.com.br/4B2ecJARJ5",
-     "vendasPeriodo": 1189
+     "itemId": "22797599385",
+     "shopId": "883941882",
+     "name": "Fone De Ouvido Bluetooth TWS E6s / A6s Sem Fio Intra-auricular com Microfone",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mofsfdh6t79c91",
+     "newPrice": 16.88,
+     "oldPrice": 16.88,
+     "discount": 0,
+     "sales": 4118,
+     "rating": 4.7,
+     "commission": 0.51,
+     "affiliateLink": "https://s.shopee.com.br/5frSP2in5F",
+     "vendasPeriodo": 1518
+    },
+    {
+     "itemId": "22092236916",
+     "shopId": "1003085235",
+     "name": "1/2/5 PCS Suportes Práticos De Controle Remoto, Suportes De Parede Para Controle Plástico De Telefones Celulares",
+     "image": "https://cf.shopee.com.br/file/sg-11134201-8257t-mwv66ca1ypsw23",
+     "newPrice": 9.9,
+     "oldPrice": 26.05,
+     "discount": 62,
+     "sales": 5024,
+     "rating": 4.9,
+     "commission": 2.28,
+     "affiliateLink": "https://s.shopee.com.br/W9MFZOOkT",
+     "vendasPeriodo": 1406
+    },
+    {
+     "itemId": "43050661409",
+     "shopId": "473616631",
+     "name": "Mousepad Gamer APEX Control Mouse pad Grande 49x42 Mouse Pad Branco Preto Blade Red Girl Titorion",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820l4-murqr7kyornme5",
+     "newPrice": 63.48,
+     "oldPrice": 99.19,
+     "discount": 36,
+     "sales": 2452,
+     "rating": 5,
+     "commission": 10.79,
+     "affiliateLink": "https://s.shopee.com.br/9KkkloUMu3",
+     "vendasPeriodo": 1181
     }
    ],
    "style": [
@@ -1253,11 +1267,11 @@
      "newPrice": 39.89,
      "oldPrice": 65.39,
      "discount": 39,
-     "sales": 9746,
+     "sales": 9785,
      "rating": 4.9,
      "commission": 3.19,
      "affiliateLink": "https://s.shopee.com.br/AUwi9zcO2H",
-     "vendasPeriodo": 4848
+     "vendasPeriodo": 4691
     },
     {
      "itemId": "58204813363",
@@ -1267,25 +1281,11 @@
      "newPrice": 39.99,
      "oldPrice": 90.89,
      "discount": 56,
-     "sales": 9924,
+     "sales": 10092,
      "rating": 4.8,
      "commission": 1.2,
      "affiliateLink": "https://s.shopee.com.br/Lpw3IolFU",
-     "vendasPeriodo": 3546
-    },
-    {
-     "itemId": "58268781432",
-     "shopId": "734901834",
-     "name": "Tenis masculino e feminino esportivo caminhada dia a dia do 33 ao 45 ENVIO IMEDIATO BARATO",
-     "image": "https://cf.shopee.com.br/file/br-11134201-820l5-mti2bchxcgldd0",
-     "newPrice": 75.53,
-     "oldPrice": 104.9,
-     "discount": 28,
-     "sales": 5797,
-     "rating": 4.8,
-     "commission": 2.27,
-     "affiliateLink": "https://s.shopee.com.br/4VfV0xzEDa",
-     "vendasPeriodo": 3227
+     "vendasPeriodo": 3850
     },
     {
      "itemId": "21399069053",
@@ -1295,11 +1295,25 @@
      "newPrice": 18.72,
      "oldPrice": 41.6,
      "discount": 55,
-     "sales": 7546,
+     "sales": 7841,
      "rating": 4.7,
      "commission": 4.49,
      "affiliateLink": "https://s.shopee.com.br/9V4Ay9gC43",
-     "vendasPeriodo": 2921
+     "vendasPeriodo": 3470
+    },
+    {
+     "itemId": "58268781432",
+     "shopId": "734901834",
+     "name": "Tenis masculino e feminino esportivo caminhada dia a dia do 33 ao 45 ENVIO IMEDIATO BARATO",
+     "image": "https://cf.shopee.com.br/file/br-11134201-820l5-mti2bchxcgldd0",
+     "newPrice": 75.53,
+     "oldPrice": 104.9,
+     "discount": 28,
+     "sales": 5901,
+     "rating": 4.8,
+     "commission": 2.27,
+     "affiliateLink": "https://s.shopee.com.br/4VfV0xzEDa",
+     "vendasPeriodo": 3202
     },
     {
      "itemId": "41518716769",
@@ -1309,11 +1323,11 @@
      "newPrice": 22.9,
      "oldPrice": 49.78,
      "discount": 54,
-     "sales": 5556,
-     "rating": 4.8,
+     "sales": 5564,
+     "rating": 4.9,
      "commission": 1.6,
      "affiliateLink": "https://s.shopee.com.br/7AgGBrOkOC",
-     "vendasPeriodo": 2687
+     "vendasPeriodo": 2611
     },
     {
      "itemId": "22997292672",
@@ -1323,39 +1337,11 @@
      "newPrice": 12.99,
      "oldPrice": 25.98,
      "discount": 50,
-     "sales": 5624,
+     "sales": 5717,
      "rating": 4.5,
      "commission": 2.99,
      "affiliateLink": "https://s.shopee.com.br/7fcWmmnAmy",
-     "vendasPeriodo": 2337
-    },
-    {
-     "itemId": "22498946077",
-     "shopId": "1384683547",
-     "name": "Vestido Feminino Regata com Fenda Lateral Canelado Midi",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mobvutq4esjqbb",
-     "newPrice": 29.81,
-     "oldPrice": 41.99,
-     "discount": 29,
-     "sales": 4250,
-     "rating": 4.5,
-     "commission": 5.07,
-     "affiliateLink": "https://s.shopee.com.br/9fNbASFEJx",
-     "vendasPeriodo": 2017
-    },
-    {
-     "itemId": "18698032904",
-     "shopId": "615604454",
-     "name": "Vestido Infantil Menina Princesa Vermelho  Natal Listrado Barrado Varias Cores para Festas De Natal",
-     "image": "https://cf.shopee.com.br/file/br-11134207-820ld-musm609u9o1sce",
-     "newPrice": 33.9,
-     "oldPrice": 96.86,
-     "discount": 65,
-     "sales": 4575,
-     "rating": 4.9,
-     "commission": 2.37,
-     "affiliateLink": "https://s.shopee.com.br/9ph1MlEayy",
-     "vendasPeriodo": 1984
+     "vendasPeriodo": 2329
     },
     {
      "itemId": "58208408918",
@@ -1365,11 +1351,25 @@
      "newPrice": 18.99,
      "oldPrice": 18.99,
      "discount": 0,
-     "sales": 5902,
+     "sales": 6240,
      "rating": 4.7,
      "commission": 0.57,
      "affiliateLink": "https://s.shopee.com.br/5VY2CnvQBP",
-     "vendasPeriodo": 1978
+     "vendasPeriodo": 2181
+    },
+    {
+     "itemId": "23091236584",
+     "shopId": "1002135077",
+     "name": "Tênis Feminino Masculino Diker Esportivo Caminhada Academia",
+     "image": "https://cf.shopee.com.br/file/br-11134207-7qukw-lgv5e9fc3x6e20",
+     "newPrice": 34.99,
+     "oldPrice": 38.88,
+     "discount": 10,
+     "sales": 6327,
+     "rating": 4.7,
+     "commission": 2.45,
+     "affiliateLink": "https://s.shopee.com.br/AKdHxgd1NE",
+     "vendasPeriodo": 2062
     },
     {
      "itemId": "23998943440",
@@ -1379,11 +1379,25 @@
      "newPrice": 39.99,
      "oldPrice": 70.16,
      "discount": 43,
-     "sales": 4690,
+     "sales": 4807,
      "rating": 4.9,
      "commission": 6,
      "affiliateLink": "https://s.shopee.com.br/9V4Ay9Frew",
-     "vendasPeriodo": 1896
+     "vendasPeriodo": 1965
+    },
+    {
+     "itemId": "18698032904",
+     "shopId": "615604454",
+     "name": "Vestido Infantil Menina Princesa Vermelho  Natal Listrado Barrado Varias Cores para Festas De Natal",
+     "image": "https://cf.shopee.com.br/file/br-11134207-820ld-musm609u9o1sce",
+     "newPrice": 33.9,
+     "oldPrice": 89.21,
+     "discount": 62,
+     "sales": 4462,
+     "rating": 4.9,
+     "commission": 2.37,
+     "affiliateLink": "https://s.shopee.com.br/9ph1MlEayy",
+     "vendasPeriodo": 1791
     }
    ]
   }
